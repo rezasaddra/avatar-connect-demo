@@ -12,7 +12,8 @@
     "init-db": "node scripts/init-db.js",
     "test:e2e": "playwright test",
     "test:e2e:headed": "playwright test --headed",
-    "test:e2e:debug": "playwright test --debug"
+    "test:e2e:debug": "playwright test --debug",
+    "postinstall": "npm run init-db"
   },
   "dependencies": {
     "@ai-sdk/anthropic": "^1.1.0",
